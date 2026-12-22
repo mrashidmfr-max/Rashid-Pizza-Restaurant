@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff4e6;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+main {
+  max-width: 700px;
+  margin: 50px auto;
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px #00000020;
+}
+
+h1 {
+  color: #c62828;
+  font-size: 36px;
+}
+
+h2 {
+  color: #16803c;
+  margin-top: 40px;
+}
+
+p {
+  font-size: 18px;
+  color: #444;
+  padding: 15px;
+  background: #fff8f0;
+  border-radius: 10px;
+}
+
+button {
+  background: #c62828;
+  color: white;
+  padding: 16px 40px;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #16803c;
+  transform: scale(1.05);
+}
+.pizza-card {
+  background: white;
+  padding: 20px;
+  margin: 25px 0;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #00000015;
+}
+
+.pizza-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.pizza-card h3 {
+  font-size: 24px;
+  color: #333;
+}
+
+.pizza-card h2 {
+  margin: 15px 0;
+}
+
+.pizza-card button {
+  padding: 10px 20px;
+  font-size: 22px;
+}
+
+.pizza-card strong {
+  margin: 0 15px;
+  font-size: 22px;
+}
+
+.whatsapp {
+  background: #128c7e;
+  width: 100%;
+  font-weight: bold;
+}
